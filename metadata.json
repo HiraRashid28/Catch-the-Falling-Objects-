@@ -1,0 +1,6 @@
+{
+  "name": "Catch the Falling Objects",
+  "description": "A vibrant 2D HTML5 Canvas arcade game demonstrating real-time rendering, geometric shapes, smooth animation, and AABB collision detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
